@@ -1,4 +1,5 @@
 
+
 pipeline {
     agent any
 
@@ -11,7 +12,7 @@ pipeline {
 
         stage('Run Python') {
             steps {
-                bat 'python test.py'
+                bat '"C:\\Users\\STUDENT\\AppData\\Local\\Programs\\Python\\Python314\\python.exe" test.py'
             }
         }
 
