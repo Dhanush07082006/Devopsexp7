@@ -1,3 +1,3 @@
 print("VVCE")
-print("Devops Continuous Intergration")
-print("Jenkins WEbhook Triggered Successfully ")
+print("DevOps Continuous Integration")
+print("Jenkins Webhook Triggered Successfully")
